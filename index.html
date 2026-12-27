@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<title>Cây thông</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@600&display=swap">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="stage"><canvas id="gl"></canvas><div id="fade"></div></div>
+<p id="tapHint">🎁 Chạm vào hộp quà để mở</p>
+<div id="ui"><button id="btnBox" class="btn">🎁 Mở hộp</button><button id="btnBook" class="btn" hidden>📖 Mở sách</button></div>
+<div id="flip" hidden><button id="prev" class="rnd">‹</button><span id="pn">1 / 6</span><button id="next" class="rnd">›</button><button id="closeBtn" class="btn sm">Đóng sách</button></div>
+<canvas id="crack"></canvas>
+<video id="vid" hidden controls playsinline preload="metadata"></video>
+<button id="music">Tắt nhạc</button>
+<p id="hint" hidden>Chạm vào màn hình để bật nhạc nền</p>
+<script src="https://cdn.jsdelivr.net/npm/three@0.128.0/build/three.min.js"></script>
+<script src="config.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
